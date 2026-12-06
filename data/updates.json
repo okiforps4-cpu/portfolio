@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-07",
+    "text": "YouTubeに配信アーカイブが公開されました。",
+    "link": "https://youtu.be/liQQriJMx6I",
+    "source": "auto"
+  },
+  {
+    "date": "2026-12-07",
+    "text": "YouTubeにショート動画が投稿されました。",
+    "link": "https://youtube.com/shorts/4gZ4-8HA3n4",
+    "source": "auto"
+  },
+  {
+    "date": "2026-12-07",
+    "text": "YouTubeに配信アーカイブが公開されました。",
+    "link": "https://youtu.be/odkhXmsyU-M",
+    "source": "auto"
+  },
+  {
     "date": "2026-12-05",
     "text": "YouTubeに動画が投稿されました。",
     "link": "https://youtu.be/ZTZx-AHOxkU",
@@ -579,24 +597,6 @@
     "date": "2026-09-12",
     "text": "YouTubeに動画が投稿されました。",
     "link": "https://youtu.be/yy-YxZks8Q0",
-    "source": "auto"
-  },
-  {
-    "date": "2026-09-11",
-    "text": "YouTubeにショート動画が投稿されました。",
-    "link": "https://youtube.com/shorts/ownR_7Hb4bY",
-    "source": "auto"
-  },
-  {
-    "date": "2026-09-11",
-    "text": "YouTubeに配信アーカイブが公開されました。",
-    "link": "https://youtu.be/FoklSKwN7rA",
-    "source": "auto"
-  },
-  {
-    "date": "2026-09-11",
-    "text": "YouTubeに配信アーカイブが公開されました。",
-    "link": "https://youtu.be/0yctLvC2AO0",
     "source": "auto"
   }
 ]
