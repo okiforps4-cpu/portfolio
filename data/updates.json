@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-08",
+    "text": "YouTubeに配信アーカイブが公開されました。",
+    "link": "https://youtu.be/AUe0k_mnzvQ",
+    "source": "auto"
+  },
+  {
     "date": "2026-12-07",
     "text": "YouTubeに配信アーカイブが公開されました。",
     "link": "https://youtu.be/liQQriJMx6I",
@@ -591,12 +597,6 @@
     "date": "2026-09-13",
     "text": "noteに記事を公開しました。",
     "link": "https://note.com/toki_murasaki/n/n9ea5efa28cad",
-    "source": "auto"
-  },
-  {
-    "date": "2026-09-12",
-    "text": "YouTubeに動画が投稿されました。",
-    "link": "https://youtu.be/yy-YxZks8Q0",
     "source": "auto"
   }
 ]
